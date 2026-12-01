@@ -1,6 +1,6 @@
-# Local LLM Lab Showcase
+# ARIG Lab Showcase
 
-Oleksandra started Local LLM Lab to build and evaluate a local language model system that adapts to one person and fits her language, way of thinking, and everyday work.
+Oleksandra started ARIG LLM Lab to build and evaluate a local language model system that adapts to one person and fits her language, way of thinking, and everyday work.
 
 The lab also documents a practical challenge Oleksandra set herself. How far can one researcher take a technical project by drawing on her own research and quality oversight skills and directing two agents from different model families? The showcase traces what she designed, decided, and reviewed, what the agents contributed, and what the team has produced so far.
 
