@@ -18,7 +18,7 @@ Public version of Roadmap v2, approved by Oleksandra on 22 November 2026 as the 
 
 ```mermaid
 mindmap
-  root((Local LLM Lab))
+  root((ARIG Lab))
     Management
       Journal and decisions
       Quality checks
@@ -103,7 +103,7 @@ These configurations help compare options. Actual capacity depends on the model,
 
 ```mermaid
 gantt
-    title Local LLM Lab, indicative phases
+    title ARIG Lab, indicative phases
     dateFormat YYYY-MM-DD
     axisFormat %b %Y
     section Definition

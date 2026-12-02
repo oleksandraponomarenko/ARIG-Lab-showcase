@@ -22,7 +22,7 @@ The build tree shows how the lab's research, requirements, capabilities and eval
 
 ```mermaid
 mindmap
-  root((Local LLM Lab))
+  root((ARIG Lab))
     Management
       Journal and decisions
       Quality checks
