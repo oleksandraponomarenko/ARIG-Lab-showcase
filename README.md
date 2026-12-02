@@ -4,9 +4,9 @@ Oleksandra started ARIG Lab to build and evaluate a local language model system 
 
 The lab also documents a practical challenge Oleksandra set herself. How far can one researcher take a technical project by drawing on her own research and quality oversight skills and directing two agents from different model families? The showcase traces what she designed, decided, and reviewed, what the agents contributed, and what the team has produced so far.
 
-**Current stage:** research and planning. The lab has produced requirements, reconciled independent safety studies, and a branching roadmap draft with an independent review. The local model, system integrations and adaptation experiments are planned.
+**Current stage:** research and planning. The lab has produced requirements, reconciled independent safety studies, and a branching roadmap, reviewed independently and approved as the lab's baseline. The local model, system integrations and adaptation experiments are planned.
 
-[Competencies and evidence](competencies/README.md) · [Lab progress, 13–20 November 2026](evidence/2026-11-20-lab-progress.md) · [Roadmap v2](roadmap/README.md)
+[Competencies and evidence](competencies/README.md) · [Lab progress, 13 November – 2 December 2026](evidence/2026-12-02-lab-progress.md) · [Roadmap v2](roadmap/README.md)
 
 ## Why a local language model?
 
@@ -30,7 +30,7 @@ mindmap
       Showcase and licences
       Funding
     Requirements
-      Goals draft
+      Goals
       Observability
       People and access
       Emergency access

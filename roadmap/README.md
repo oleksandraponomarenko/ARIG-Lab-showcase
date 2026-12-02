@@ -1,6 +1,6 @@
 # Roadmap for a personal local language model
 
-Public version of the November 2026 Roadmap v2 working draft. Claude Code prepared the draft, Oleksandra set its direction, and Codex reviewed it independently. The roadmap remains under revision. Hardware configurations, capabilities and dates are indicative.
+Public version of Roadmap v2, approved by Oleksandra on 22 November 2026 as the lab's baseline. Claude Code prepared the draft, Oleksandra set its direction, and Codex reviewed it independently. It changes only by Oleksandra's decision. Hardware configurations, capabilities and dates are indicative.
 
 ## 1. From where to where
 
@@ -26,7 +26,7 @@ mindmap
       Showcase and licences
       Funding
     Requirements
-      Goals draft
+      Goals
       Observability
       People and access
       Emergency access
@@ -129,7 +129,7 @@ The chart is an illustrative schedule from the working draft. The funding checkp
 ```mermaid
 flowchart TD
     Evidence["Initial safety studies and reconciliation — completed"] --> Specification["System specification — planned"]
-    Definition["Requirements and roadmap revision — in progress"] --> Specification
+    Definition["Requirements and roadmap revision — approved"] --> Specification
     Specification --> Baseline["Small local-model baseline — planned"]
     Baseline --> Adaptation["Personalisation and comparison — planned"]
     Adaptation --> Expansion["More capable configurations and integrations — conditional"]
