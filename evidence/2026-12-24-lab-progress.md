@@ -45,7 +45,9 @@ Exact match gave the 1.7B and 4B models the same score. Digit accuracy separated
 
 ## Did the adapter earn a deployment recommendation?
 
-The pilot tested a small LoRA adapter on two Qwen2.5 Instruct models, 1.5B and 3B. Within each run, 16 held-out cases were evaluated under four conditions with two responses per case. A case required both responses to pass. The two model runs used different numerical precision.
+The pilot tested a small LoRA adapter on two Qwen2.5 Instruct models, 1.5B and 3B. Within each run, 16 held-out cases were evaluated under four conditions. A conversation passed when it met both scoring criteria. The two model runs used different numerical precision.
+
+> **Clarification · 24 December 2026.** The two checks applied to each conversation. The original wording described them as two responses. The 128 conversations contained 368 model replies, with 256 binary checks per scoring pass.
 
 Two AI-assisted scoring passes on blinded outputs agreed on 229 of 256 binary judgments (89.5%, Cohen’s κ ≈ 0.72). Agreement measures consistency, not correctness. No condition passed more than four of 16 cases under either scoring pass. The pilot did not establish a reliable adapter advantage. The recommendation was to revise the evaluation before considering deployment.
 
