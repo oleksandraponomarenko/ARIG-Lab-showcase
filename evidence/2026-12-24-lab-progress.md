@@ -8,7 +8,9 @@ Suppose you ask an assistant to end factual answers with a source. The next six 
 
 I’d want to see what happened to the other ten replies.
 
-On 2 December, I had a plan for testing a personal language model. By 24 December, the lab had a working prototype. The experiments below used synthetic examples in a CPU cloud environment. How the system would work on my laptop and how well it would adapt to me are still open questions.
+On 2 December, I had a research plan. By 24 December, I had a working prototype. Somewhere between those two dates, a collection of evenings and weekends had turned into a series of controlled experiments.
+
+The experiments below used synthetic examples in a CPU cloud environment. How the system would work on my laptop and how well it would adapt to me are still open questions.
 
 ## A correction that stays in scope
 

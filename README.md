@@ -2,7 +2,9 @@
 
 *Oleksandra Ponomarenko · ARIG Lab*
 
-Can I correct one behavior without changing how the assistant responds to unrelated requests?
+I work full-time as an analyst. ARIG Lab is my independent, self-funded research project, which I pursue outside my professional working hours, primarily in the evenings and on weekends.
+
+**Can I correct one behavior without changing how the assistant responds to unrelated requests?**
 
 I started this lab to build a language model system that adapts to how I think, speak and work. By 24 December 2026, the lab had moved from a research plan to a working cloud prototype and a series of controlled pilots. Local deployment and adaptation to my own work remain open questions.
 
